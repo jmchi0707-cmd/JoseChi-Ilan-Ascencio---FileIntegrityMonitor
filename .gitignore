@@ -228,4 +228,6 @@ __marimo__/
 
 # File Integrity Monitor runtime data
 /registry.json
+/Testing/
+/Testing 2/
 /snapshots/

@@ -70,6 +70,16 @@ The application creates `registry.json` and the `snapshots/` directory at runtim
 
 The backend and interface were integrated to create a collaborative desktop application.
 
+## Project Presentation
+
+This presentation covers the project's purpose, technical
+implementation, application demonstrations, and individual
+team member contributions.
+
+Google Slides Presentation Link:
+ 
+https://docs.google.com/presentation/d/11k0FqtGnGjHQ5uWS5-CfktTRwRGx1pfi/edit?usp=sharing&ouid=113173138547098436858&rtpof=true&sd=true
+
 ## Scope and Limitations
 
 This is an educational file integrity monitoring project. Validation is performed on demand rather than continuously. The current implementation scans files directly inside selected directories, not nested subdirectories. It identifies differences from a saved baseline but does not determine whether a change is malicious. For reliable integrity verification, the baseline itself must be protected from unauthorized modification.
