@@ -20,8 +20,8 @@ A Python desktop application that detects changes to files by comparing their SH
 ### Run the application
 
 ```bash
-git clone https://github.com/jmchi0707-cmd/JoseChi-FileIntegrityMonitor.git
-cd JoseChi-FileIntegrityMonitor
+git clone https://github.com/jmchi0707-cmd/JoseChi-Ilan-Ascencio---FileIntegrityMonitor
+cd JoseChi-Ilan-Ascencio---FileIntegrityMonitor
 python graphics.py
 ```
 

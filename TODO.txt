@@ -19,7 +19,7 @@ I'd like to make a json file which holds the monitor directory paths
  Future Features:
  Stable ID
  Alphabetical Order sorting for JSON
- Alphabetical Order binary searc
+ Alphabetical Order binary search
 Layers:
 registry.json: holds previously saved directories through a JSON file which uses object lists and list comprehension
 to store values to do with every directory. These values that are stored are:
